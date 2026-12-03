@@ -5,8 +5,6 @@
 
 ## Contents
 
-This repository contains 50 Python programs based on file handling, file operations, string processing and the OS module.
-
 ## Programs List
 
 | Question No. | File Name | Description |
@@ -62,17 +60,3 @@ This repository contains 50 Python programs based on file handling, file operati
 | 49 | [Q49.py](Q49.py) | Rename a text file and display its contents. |
 | 50 | [Q50.py](Q50.py) | Create, write, read, close and delete a file. |
 
-## How to Run
-
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the folder in VS Code or any Python IDE.
-4. Run any program using:
-
-```bash
-python Q01.py
-```
-
-## Repository Files
-
-This repository contains 50 individual Python programs (`Q01.py` to `Q50.py`) and this README file.
